@@ -41,6 +41,27 @@ app.get("/taller", (req, res) => {
   `);
 });
 
+app.get(["/contacto", "/contact"], (req, res) => {
+  res.send(`
+    <!doctype html>
+    <html lang="es">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contacto</title>
+      </head>
+      <body style="margin: 0; font-family: sans-serif; background: #121212; color: #ffffff;">
+        <main style="max-width: 600px; margin: 0 auto; padding: 60px 20px; text-align: center;">
+          <h1 style="color: #00e5ff;">Contáctanos</h1>
+          <p>¿Tenés alguna consulta? Estamos para ayudarte.</p>
+          <p><strong>Email:</strong> contacto@taller.com</p>
+          <p><strong>Teléfono:</strong> +54 11 1234-5678</p>
+        </main>
+      </body>
+    </html>
+  `);
+});
+
 app.listen(port, () => {
   console.log(`Server listening on port ${port}`);
 });
